@@ -4,6 +4,8 @@ A responsive recipe discovery app for searching meals, browsing by cuisine, and 
 
 **Live demo:** [Meal Recipe Explorer](https://adityapatil05.github.io/Meal_Recipe/)
 
+![Meal Recipe Explorer homepage](docs/screenshots/home.png)
+
 ## Features
 
 - Search meals by name or browse recipes by cuisine
