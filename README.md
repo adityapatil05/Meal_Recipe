@@ -2,6 +2,8 @@
 
 A responsive recipe discovery app for searching meals, browsing by cuisine, and exploring ingredients and cooking instructions. Recipe data and images are provided by [TheMealDB](https://www.themealdb.com/).
 
+**Live demo:** [Meal Recipe Explorer](https://adityapatil05.github.io/Meal_Recipe/)
+
 ## Features
 
 - Search meals by name or browse recipes by cuisine
