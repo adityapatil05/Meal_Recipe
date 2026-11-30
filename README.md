@@ -1,74 +1,50 @@
-# 🍽️ Meal Recipe Explorer
+# Meal Recipe Explorer
 
-A responsive recipe discovery web application that helps users explore meals from different cuisines, search for recipes, and discover cooking instructions.
+A responsive recipe discovery app for searching meals, browsing by cuisine, and exploring ingredients and cooking instructions. Recipe data and images are provided by [TheMealDB](https://www.themealdb.com/).
 
-## ✨ Features
+## Features
 
-- 🔍 Search recipes by meal name.
-- 🌍 Explore recipes by cuisine and area.
-- 🥗 Vegetarian and non-vegetarian meal indicators.
-- 🍲 View detailed recipe information.
-- 📸 Display recipe images and categories.
-- 🎥 Watch related recipe videos.
-- 📱 Responsive user interface.
-- ⌨️ Keyboard-accessible recipe cards.
+- Search meals by name or browse recipes by cuisine
+- View recipe images, category, cuisine, ingredients, measurements, and instructions
+- Watch an embedded recipe video when one is available
+- Responsive layout with keyboard-accessible recipe cards
+- Vegetarian and non-vegetarian indicators based on meal details; check ingredients and instructions for dietary requirements
 
-## 🛠️ Tech Stack
+## Built With
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Application structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Application logic and interactions |
-| Bootstrap | Layout and UI components |
-| TheMealDB API | Recipe data and images |
+- HTML5, CSS3, and JavaScript
+- Bootstrap
+- TheMealDB API
 
-## 📂 Project Structure
+## Run Locally
 
-```text
-Meal_Recipe/
-│
-├── index.html
-├── bootstrap.min.css
-├── Aditya.jpg
-└── README.md
-```
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
+No package installation or build step is required. Clone the repository and serve the project directory with a local web server:
 
 ```bash
 git clone https://github.com/adityapatil05/Meal_Recipe.git
-```
-
-### 2. Open the project
-
-```bash
 cd Meal_Recipe
+python -m http.server 8000
 ```
 
-### 3. Run the application
+Open [http://localhost:8000](http://localhost:8000) in your browser. You can also use VS Code Live Server. An internet connection is required to load recipe data and images from TheMealDB.
 
-Open `index.html` using VS Code Live Server or your preferred local web server.
+## Project Files
 
-An internet connection is required to retrieve recipe data from TheMealDB API.
+```text
+Meal_Recipe/
+├── index.html          # App markup, styles, and client-side logic
+├── bootstrap.min.css   # Bootstrap stylesheet
+├── Aditya.jpg          # Creator profile image
+└── README.md
+```
 
-## 🔗 API Used
+## Data Source
 
-**TheMealDB API**
+The app uses TheMealDB's public API to search meals, filter by cuisine, and retrieve recipe details. Availability of recipes and optional video links depends on the API response.
 
-Used to retrieve meal information, recipe images, ingredients, cooking instructions, and cuisine details.
+## Author
 
-Website: https://www.themealdb.com/
+Aditya Mhatarmare
 
-## 👨‍💻 Developer
-
-**Aditya Patil**
-
-- GitHub: [@adityapatil05](https://github.com/adityapatil05)
-- LinkedIn: [Aditya Mhatarmare](https://linkedin.com/in/aditya-mhatarmare0101)
-
----
-
-⭐ If you find this project interesting, feel free to explore the repository!
+- [GitHub](https://github.com/adityapatil05)
+- [LinkedIn](https://linkedin.com/in/aditya-mhatarmare0101)
